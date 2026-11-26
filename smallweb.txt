@@ -20952,6 +20952,7 @@ https://labs.davlgd.com/index.xml
 https://labs.steren.fr/atom.xml
 https://labs.tomasino.org/index.xml
 https://lacey.se/feed.xml
+http://laceylouwagie.com/rss/
 https://lachefnet.wordpress.com/feed/
 https://lachlan-gray.com/rss.xml
 https://lachlanbarclay.net/feed.xml
@@ -26635,6 +26636,7 @@ https://op-co.de/blog/index.rss
 https://op111.net/feed.xml
 https://opacity.ru/rss/
 https://opcraft.co/feed.atom
+https://opello.org/blog/rss.xml
 https://open-nexus-os.io/blog/atom.xml
 https://openai-sucks.bearblog.dev/feed/
 https://openchessboard.com/index.php/feed/
